@@ -1,0 +1,6 @@
+<h2>My Gatepasses</h2>
+<ul>
+  {% for g in gatepasses %}
+    <li>{{ g.reason }} - {{ g.status }}</li>
+  {% endfor %}
+</ul>
